@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0C1B3A"><meta name="robots" content="noindex,nofollow"><title>Monthly cashbook | LaunchDesk</title><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./cashbook.css"><script src="./demo.js" defer></script></head>
+<body class="demo-body">
+<a class="skip" href="#main">Skip to content</a>
+<header class="cash-header"><div class="shell demo-nav"><a class="footer-brand" href="./">LaunchDesk</a><a class="cash-back" href="./#bookkeeping">Back to bookkeeping</a></div></header>
+<main id="main">
+ <section class="cash-intro" aria-labelledby="cash-title"><div class="shell cash-intro-inner">
+  <div><h1 id="cash-title">Monthly cashbook</h1><p>ClearDay Cleaning <span>· Fictional sample</span></p></div>
+  <div class="month-control"><label for="cash-month">Reporting month</label><select id="cash-month"><option value="sep">September 2026</option><option value="oct">October 2026</option><option value="nov" selected>November 2026</option></select></div>
+ </div></section>
+ <div class="shell cash-workspace">
+ <section class="monthly-summary" aria-labelledby="summary-title"><h2 id="summary-title">Monthly summary</h2>
+  <dl class="summary-values" aria-live="polite"><div><dt>Cash received</dt><dd id="receipts">₦370,000</dd></div><div><dt>Cash paid out</dt><dd id="outflows">₦112,000</dd></div><div><dt>Net cash movement</dt><dd id="net">₦258,000</dd></div></dl>
+  <p>Cash received minus cash paid out. This is not profit.</p>
+ </section>
+ <div class="cash-columns">
+ <section class="ledger" aria-labelledby="ledger-title"><div class="ledger-heading"><h2 id="ledger-title">November transactions</h2><span id="row-count">5 entries</span></div>
+  <table><thead><tr><th scope="col">Date</th><th scope="col">Transaction</th><th scope="col">Cash in / out</th></tr></thead><tbody id="transactions">
+   <tr><td>05 Nov</td><th scope="row">Office cleaning<span>Service income</span></th><td>+₦125,000</td></tr>
+   <tr><td>10 Nov</td><th scope="row">Cleaning supplies<span>Supplies</span></th><td>−₦37,000</td></tr>
+   <tr><td>13 Nov</td><th scope="row">Office cleaning deposit<span>Invoice CD-001</span></th><td>+₦95,000</td></tr>
+   <tr><td>20 Nov</td><th scope="row">Cleaning team wages<span>Labour</span></th><td>−₦75,000</td></tr>
+   <tr><td>23 Nov</td><th scope="row">Monthly cleaning service<span>Service income</span></th><td>+₦150,000</td></tr>
+  </tbody></table>
+ </section>
+ <aside class="invoice-pane" aria-labelledby="invoice-title">
+  <h2 id="invoice-title">Sample invoice</h2><p id="invoice-ref">CD-001 · November</p>
+  <div id="invoice-detail"><dl class="cash-list"><div><dt>Invoiced</dt><dd>₦150,000</dd></div><div><dt>Received</dt><dd id="invoice-paid">₦95,000</dd></div><div><dt>Still due</dt><dd id="invoice-due">₦55,000</dd></div></dl>
+  <button id="sample-payment" class="button primary" type="button">Record sample payment</button><p class="demo-note">Try logging ₦55,000. Changes stay on this page and reset on reload.</p></div>
+  <p id="invoice-empty" hidden>No sample invoice for this month. Choose November to try recording a payment.</p>
+  <p role="status" id="payment-status"></p>
+ </aside>
+ </div>
+ <noscript><p>Enable JavaScript to switch months or try recording a sample payment.</p></noscript>
+ </div>
+</main>
+<footer class="shell footer"><a class="footer-brand" href="./">LaunchDesk</a><span>Pre-launch test site · Fictional data only</span></footer>
+</body></html>
